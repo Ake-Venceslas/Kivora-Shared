@@ -1,0 +1,23 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "rootDir": ".",
+    "outDir": "./dist"
+  },
+  "include": [
+    "*.ts",
+    "types/**/*",
+    "schemas/**/*",
+    "constants/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
