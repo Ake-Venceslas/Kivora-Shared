@@ -1,9 +1,15 @@
 {
-  "extends": "../tsconfig.json",
   "compilerOptions": {
     "target": "ES2023",
     "module": "nodenext",
     "moduleResolution": "nodenext",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
     "declaration": true,
     "declarationMap": true,
     "sourceMap": true,

@@ -36,11 +36,23 @@
       ]
     }
   },
+  "files": [
+    "dist",
+    "package.json",
+    "index.ts",
+    "constants",
+    "schemas",
+    "types"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
     "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
   }
 }
